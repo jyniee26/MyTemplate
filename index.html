@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Responsive meta tag -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+    /* Basic responsive styles */
+    body { margin: 0; font-family: Arial, sans-serif; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .nav-btn { margin-left: auto; }
+    .service-cards { display: flex; flex-wrap: wrap; gap: 16px; }
+    .card { flex: 1 1 150px; min-width: 150px; box-sizing: border-box; }
+    @media (max-width: 900px) {
+        nav { flex-direction: column; align-items: flex-start; width: 100%; }
+        .service-cards { gap: 40px; }
+    }
+    @media (max-width: 600px) {
+        nav { flex-direction: column; align-items: flex-start; width: 100%; }
+        .service-cards { flex-direction: column; gap: 20px; align-items: center; }
+        .card { width: 95vw; }
+    }
+</style>
+    
+</head>
+<body>
+
+    <div class="above">
+        <p>FASHION IS PASSION</p>
+    </div>
+
+    <header>
+        <div class="logo">LET ME DRESS YOU</div>
+        <nav>
+            <a href="#hero">HOME</a>
+            <a href="#service">ITEMS</a>
+            <a href="#about">ABOUT</a>
+            <a href="#testimonials">TESTIMONIALS</a>
+            <a href="#contact">CONTACT</a>
+            <button class="nav-btn" onclick="location.href='#book'">BUY OUTFIT</button>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hertext">
+            <h1>LIFE CHANGING</h1>
+            <p>WEAR WHO YOU ARE!</p>
+        </div>
+        <div class="hero-img">
+            <img src="images/d58a5c44-49e6-40d7-8f70-09d170913e43-removebg-preview.png" alt="myself">
+            <img src="images/bf2dcde0-5a9a-49da-a5f4-684958c2a02d-removebg-preview.png" alt="myself">
+            <img src="images/32acba3f-b397-48ee-b94a-33070bd2b146-removebg-preview.png" alt="myself">
+        </div>
+    </section>
+
+    <section class="service" id="service">
+        <h2>Our Items</h2>
+        <div class="service-cards">
+            <div class="card">
+                <img src="images/formal-removebg-preview.png" alt="Formal">
+                <p>Formal</p>
+            </div>
+            <div class="card">
+                <img src="images/casual-removebg-preview.png" alt="Casual">
+                <p>Casual</p>
+            </div>
+            <div class="card" id="wedding">
+                <img src="images/wedding-removebg-preview.png" alt="Wedding">
+                <p>Dreamy</p>
+            </div>
+            <div class="card" id="spa">
+                <img src="images/aesthetic-removebg-preview.png" alt="Aesthetic">
+                <p>Aesthetic</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Fashion is Passion Clothing</h2>
+        <p>At Fashion is Passion, we don’t just follow trends — we set them. With over a decade of experience in fashion, we craft bold, statement-making pieces for those who dare to express themselves. Every stitch, every fabric, every design is fueled by one thing: pure passion.
+Because fashion isn't just what you wear — it's who you are.</p>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="testimonial-text">
+            <h3>"Wearing Fashion is Passion always makes me feel seen. Their designs are bold, fearless, and unapologetically me."</h3>
+            <p>- Satisfied Buyer</p>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Stay in Touch</h2>
+        <p>Subscribe to our mailing list for exclusive offers and beauty tips.</p>
+        <input type="email" placeholder="Enter your email">
+        <button>Subscribe</button>
+    </section>
+
+    <section class="book" id="book">
+        <div class="book-info">
+            <h2>Reserve and Purchase</h2>
+        </div>
+        <p>Choose your best choice!</p>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="ig" placeholder="Instagram" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer> 
+        <p>© 2025 The Fashion. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

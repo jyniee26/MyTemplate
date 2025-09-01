@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fec3c3;
+    color: #fcf9f9;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+
+.above {
+    background: #fffafa;
+    color: #780808;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 50px;
+    background: #8a0505;
+    position: relative;
+}
+
+header .logo {
+    position: absolute;
+    left: 50px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+header nav {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #fbf9fa;
+    font-weight: bold;
+    font-size: 24px;
+    transition: 0.3s;
+}
+
+
+header nav a:hover {
+    text-decoration: underline;
+    color: rgb(236, 222, 226);
+}
+
+
+.nav-btn {
+    padding: 8px 18px;
+    background: #fffdfd;
+    color: #760505;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.nav-btn:hover {
+    background: #fcf8f8;
+}
+
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+    background: #820202;
+    color: #fcf8f9;
+}
+
+.hertext h1 {
+    font-size: 50px;
+    color: #f7f4f5;
+    margin-bottom: 10px;
+}
+
+.hero {
+    background: url('images/bg.jpg') center/cover no-repeat;
+    padding: 0px 50px;
+    text-align: center;
+    position: relative;
+}
+
+
+
+.hero-text p {
+    font-size: 18px;
+    color: #fff9f9;
+}
+
+
+.service {
+    text-align: center;
+    padding: 100px 50px;
+    background: #181010;
+    justify-content: center;
+}
+
+.service h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #fbf7f7;
+
+}
+
+.service-cards {
+    display:flex;
+    justify-content: center;
+    gap: 200px;
+    margin-top: 10px;
+   
+}
+
+.card {
+    background: #860909;
+    border-radius: 0px;
+    padding: 50px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card img {
+     width: 100%;
+    max-height: 300px;
+    object-fit: contain; /* changed from cover to contain */
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    background: #fff; 
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-size: 30px;
+    color: #820419;
+}
+
+.card p {
+    margin-top: 0px;
+    font-size: 20px;
+    color: #f1e9e9;
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+.about {
+    text-align: center;
+    padding: 50px 20px;
+    background: #8c0909;
+}
+
+.about h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #f7f1f3;
+}
+
+.about p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #fcf8f8;
+}
+
+
+.testimonials {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f8f6f6;
+}
+
+.testimonials h3 {
+    max-width: 700px;
+    margin: 0 auto 15px;
+    font-size: 18px;
+    color: #0c0000;
+    font-style: italic;
+}
+
+
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+    background: #850404;
+}
+
+.contact h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #f6f5f7;
+}
+
+.contact p {
+    margin-bottom: 15px;
+    color: #fcf7f7;
+}
+
+.contact input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #fbf9f9;
+    border-radius: 5px;
+}
+
+.contact button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background: #0c0003;
+    color: #e7d0d0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background: #140102;
+}
+
+
+.book {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fcf8f8;
+}
+
+.book .book-info {
+    width: 600px;
+    margin: 0 auto 20px;
+    text-align: center;
+}
+
+.book h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    color: #130101;
+    justify-content: center;
+}
+
+.book p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.book form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.book input,
+.book button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.book button {
+    background: #840808;
+    color: #fff;
+    cursor: pointer;
+    border: none;
+}
+
+.book button:hover {
+    background: #7d0606;
+}
+
+
+footer {
+    background: #851111;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 14px;
+}
